@@ -491,8 +491,19 @@ export function App() {
               Urban meadow architecture and native wildflower roof restoration across Copenhagen, Oslo, and Zurich.
             </p>
           </div>
-          <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/55">
-            © 2027 Verda Botanicals Lab
+          <div className="flex flex-col md:items-end gap-2">
+            <a
+              href="https://sowebuild.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-white/80 hover:text-white transition-colors"
+            >
+              <img src="./brand/sowebuild-symbol.svg" alt="SoWeBuild" className="h-3.5 w-3.5" />
+              <span>Crafted by sowebuild.in</span>
+            </a>
+            <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/55">
+              © 2027 Verda Botanicals Lab
+            </div>
           </div>
         </div>
       </footer>
