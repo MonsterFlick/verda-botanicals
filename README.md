@@ -1,17 +1,27 @@
-﻿# Verda — Urban Meadow Architecture & Living Roofs
+# Verda - Urban Meadow Architecture & Living Roofs
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-111111?style=for-the-badge)](https://monsterflick.github.io/verda-botanicals/)
+[![Auto Record](https://img.shields.io/badge/Auto%20Scroll-%2Fauto-333333?style=for-the-badge)](https://monsterflick.github.io/verda-botanicals/auto/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?style=for-the-badge)](https://gsap.com)
 
-Ecological architecture site featuring a sky-to-meadow parallax hero, interactive soil stratum blueprint, asymmetric district bento cards, and an animated seasonal bloom index.
+## About This Site
+
+An editorial website for **Verda**, a fictional ecological architecture collective that transforms flat concrete rooftops into native wildflower meadows and stormwater-retaining habitats.
+
+- **Best for:** Landscape architects, sustainable architecture practices, climate nonprofits, and civic design studios.
+- **Key highlights:** Daylight cobalt sky to green meadow parallax hero, interactive soil stratum blueprint switcher (`FLORA` / `SOIL` / `DRAIN`), asymmetric district bento cards, and animated seasonal bloom index chart.
+- **Smooth motion:** Lenis inertia scrolling + GSAP ScrollTrigger choreography (respects prefers-reduced-motion).
+- **Hands-free recording route:** Open [/auto/](https://monsterflick.github.io/verda-botanicals/auto/) for automatic section-by-section smooth scrolling (Space to pause/resume, R to restart).
 
 > Crafted with care by **[SoWeBuild](https://sowebuild.in)** (sowebuild.in).
 
 ## Live Preview
-**[Open Live Site →](https://monsterflick.github.io/verda-botanicals/)**
+
+- **Main site:** [https://monsterflick.github.io/verda-botanicals/](https://monsterflick.github.io/verda-botanicals/)
+- **Auto-scroll demo:** [https://monsterflick.github.io/verda-botanicals/auto/](https://monsterflick.github.io/verda-botanicals/auto/)
 
 ## Screenshots
 
@@ -26,17 +36,17 @@ Ecological architecture site featuring a sky-to-meadow parallax hero, interactiv
 
 ## Local Development
 
-`ash
+```bash
 npm install
 npm run dev
-`
+```
 
 ## Production Build
 
-`ash
+```bash
 npm run build
 npm run preview
-`
+```
 
 ---
 
