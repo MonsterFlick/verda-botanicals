@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+﻿import { useEffect, useRef, useState } from 'react';
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -12,7 +12,7 @@ const LAYERS = [
     name: 'Native Flora Blanket',
     depth: '140 mm canopy',
     spec: '32 drought-hardy perennial grasses & wild yarrow',
-    cooling: '-4.2°C roof delta',
+    cooling: '-4.2Â°C roof delta',
   },
   {
     id: 'soil',
@@ -26,7 +26,7 @@ const LAYERS = [
     name: 'Root-Safe Drainage',
     depth: '40 mm reservoir',
     spec: 'Recycled honeycomb cells holding capillary moisture',
-    cooling: '3.6× slower runoff',
+    cooling: '3.6Ã— slower runoff',
   },
 ];
 
@@ -42,6 +42,7 @@ export function App() {
     if (prefersReduced) return;
 
     const lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    (window as unknown as { __LENIS__?: typeof lenis }).__LENIS__ = lenis;
     lenis.on('scroll', ScrollTrigger.update);
     const tick = (time: number) => lenis.raf(time * 1000);
     gsap.ticker.add(tick);
@@ -235,7 +236,7 @@ export function App() {
               href="#systems"
               className="inline-flex items-center gap-2 px-5 py-3 text-xs font-medium text-white/95 hover:text-white transition-colors"
             >
-              Inspect Soil Layers →
+              Inspect Soil Layers â†’
             </a>
           </div>
         </div>
@@ -457,22 +458,22 @@ export function App() {
           </div>
           <div className="lg:col-span-5 v-reveal">
             <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#1D52F0]">
-              Case Study · Aarhus
+              Case Study Â· Aarhus
             </span>
             <h2 className="mt-3 font-serif text-[clamp(2.3rem,4vw,3.4rem)] leading-[1.02] text-[#0D1A3B]">
               Timber Pavilion &amp; Meadow Deck
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-[#526080]">
               Built with cross-laminated local pine and seeded with coastal yarrow, fescue, and wild thyme. In its first
-              summer, roof surface temperatures dropped by 19°C compared to surrounding asphalt.
+              summer, roof surface temperatures dropped by 19Â°C compared to surrounding asphalt.
             </p>
             <div className="mt-7 grid grid-cols-2 gap-4 border-t border-[#0D1A3B]/10 pt-6">
               <div>
-                <p className="font-serif text-4xl text-[#0D1A3B]">1,420m²</p>
+                <p className="font-serif text-4xl text-[#0D1A3B]">1,420mÂ²</p>
                 <p className="font-mono text-[10px] uppercase text-[#6D7994] mt-1">Living Roof Area</p>
               </div>
               <div>
-                <p className="font-serif text-4xl text-[#2F7A28]">-19°C</p>
+                <p className="font-serif text-4xl text-[#2F7A28]">-19Â°C</p>
                 <p className="font-mono text-[10px] uppercase text-[#6D7994] mt-1">Peak Surface Drop</p>
               </div>
             </div>
@@ -502,7 +503,7 @@ export function App() {
               <span>Crafted by sowebuild.in</span>
             </a>
             <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/55">
-              © 2027 Verda Botanicals Lab
+              Â© 2027 Verda Botanicals Lab
             </div>
           </div>
         </div>
