@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type Lenis from 'lenis';
 import { isAutoRecordMode, useAutoRecord, type AutoWaypoint } from '../hooks/useAutoRecord';
 
